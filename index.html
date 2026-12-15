@@ -112,7 +112,7 @@ footer{text-align:center;color:var(--muted);margin-top:60px;font-size:.92rem}
 </header>
 
 <nav class="toc"><div class="wrap">
-  <a href="#ruta">🗺️ Ruta</a><a href="#requisitos">🛂 Requisitos</a><a href="#dinero">💶 Dinero</a>
+  <a href="#ruta">🗺️ Ruta</a><a href="#hoteles">🏨 Hoteles</a><a href="#requisitos">🛂 Requisitos</a><a href="#dinero">💶 Dinero</a>
   <a href="#presupuesto">🧾 Presupuesto</a><a href="#entradas">🎟️ Entradas</a><a href="#calendario">🗓️ Calendario</a><a href="#pendientes">❓ Pendientes</a>
 </div></nav>
 
@@ -154,13 +154,27 @@ footer{text-align:center;color:var(--muted);margin-top:60px;font-size:.92rem}
   <div class="note blue">💡 <b>Última noche (24–25 junio):</b> dormir en Bilbao o Madrid para despedirse… o salir directo desde Roma y ahorrar un vuelo interno. A decidir en familia.</div>
 </section>
 
+<section id="hoteles">
+  <h2>🏨 Reservas de hotel en todos los lugares</h2>
+  <p class="sub">Reserva real en cada ciudad, a nombre de los viajeros y para las fechas exactas de la ruta. Así la prueba de alojamiento queda cubierta de principio a fin.</p>
+  <table>
+    <tr><th>Ciudad</th><th>Fechas</th><th>Noches</th><th>Condiciones a buscar</th><th>Estado</th></tr>
+    <tr><td>🌉 <b>Bilbao</b></td><td>5 – 11 junio</td><td>6</td><td rowspan="4">✅ Sin pago por adelantado<br>✅ Cancelación gratuita<br>⚠️ En el peor caso, cargo solo de la <b>primera noche</b> si se cancela, nunca toda la estancia<br>👨‍👩‍👧 Habitación familiar (2 adultos + niña)</td><td><span class="badge b-info">Por reservar</span></td></tr>
+    <tr><td>⚽ <b>Barcelona</b></td><td>11 – 15 junio</td><td>4</td><td><span class="badge b-info">Por reservar</span></td></tr>
+    <tr><td>🏰 <b>París / Disneyland</b></td><td>15 – 19 junio</td><td>4</td><td><span class="badge b-info">Por reservar</span></td></tr>
+    <tr><td>⛪ <b>Roma</b></td><td>19 – 24 junio</td><td>5</td><td><span class="badge b-info">Por reservar</span></td></tr>
+  </table>
+  <div class="note blue">💡 Al reservar, guardar la confirmación de cada hotel (impresa y en el móvil) junto al billete de vuelta y el seguro: es la carpeta que pueden pedir en frontera.</div>
+  <div class="note">🧾 <b>Presupuesto:</b> la tabla de abajo cuenta 13 noches de hotel fuera de Bilbao. Si en Bilbao se usa hotel las 6 noches, sumar unos 660–1.080 € más al total.</div>
+</section>
+
 <section id="requisitos">
   <h2>🛂 Requisitos para entrar</h2>
   <p class="sub">Buena noticia: <b>los colombianos no necesitan visa</b> para turismo en el espacio Schengen (hasta 90 días en 180). Pero en la frontera pueden pedir estas pruebas: llevarlas impresas y en el móvil.</p>
   <ul class="check">
     <li><input type="checkbox" id="r1"><label for="r1"><b>Pasaportes vigentes</b> — al menos 3 meses después de salir de Europa (hasta finales de septiembre 2027; mejor 6 meses).<small>También el de la niña.</small></label></li>
     <li><input type="checkbox" id="r2"><label for="r2"><b>Billete de ida y vuelta cerrado</b>, a nombre de cada viajero.<small>Es la prueba de que vuelven a Colombia.</small></label></li>
-    <li><input type="checkbox" id="r3"><label for="r3"><b>Alojamiento demostrado</b> — reservas de hotel de cada ciudad donde duerman en hotel.<small><b>Criterio de reserva:</b> sin pago por adelantado y cancelación gratuita; en el peor caso, que al cancelar cobren solo la primera noche, nunca toda la estancia. Las reservas deben corresponder a la estancia real.</small></label></li>
+    <li><input type="checkbox" id="r3"><label for="r3"><b>Alojamiento demostrado</b> — reservas de hotel reales en <b>todos los lugares</b>: Bilbao, Barcelona, París y Roma.<small><b>Criterio de reserva:</b> sin pago por adelantado y cancelación gratuita; en el peor caso, que al cancelar cobren solo la primera noche, nunca toda la estancia. Las reservas deben corresponder a la estancia real.</small></label></li>
     <li><input type="checkbox" id="r4"><label for="r4"><b>Carta de invitación oficial — solo si duermen en casa de la familia</b> en Bilbao. No es un visado: es la prueba de alojamiento cuando no hay hotel.<small>Si duermen en hotel todas las noches, no hace falta: bastan las reservas. Si duermen en casa, la tramita quien invita en la Policía Nacional de Bilbao, con cita previa. Tasas: 75,05 € de solicitud + 6,54 € de expedición por carta. No es inmediata: pedirla con semanas de margen y enviar el original a Cúcuta.</small></label></li>
     <li><input type="checkbox" id="r5"><label for="r5"><b>Seguro de viaje</b> mínimo 30.000 €, con repatriación, válido en todo Schengen.<small>El consulado de España lo lista entre los requisitos. Con una niña de 5 años, imprescindible sí o sí.</small></label></li>
     <li><input type="checkbox" id="r6"><label for="r6"><b>Dinero suficiente demostrable</b> (ver sección 💶).<small>Efectivo, tarjetas y extractos bancarios actualizados.</small></label></li>
@@ -243,7 +257,7 @@ footer{text-align:center;color:var(--muted);margin-top:60px;font-size:.92rem}
 <section id="pendientes">
   <h2>❓ Preguntas para cerrar el plan</h2>
   <div class="grid g2">
-    <div class="card"><div class="icon">🏠</div><h3>Bilbao: casa de la familia ✅</h3><p>Confirmado. Pendiente decidir la prueba de alojamiento para esos días: carta de invitación oficial o noches reales de hotel.</p></div>
+    <div class="card"><div class="icon">🏠</div><h3>Bilbao: casa de la familia ✅</h3><p>Confirmado. Con reserva de hotel real también en Bilbao, como en el resto de ciudades.</p></div>
     <div class="card"><div class="icon">🧭</div><h3>Viajan solos ✅</h3><p>Confirmado: nadie les acompaña entre ciudades. Conviene dejarles todo reservado y explicado por escrito.</p></div>
     <div class="card"><div class="icon">💰</div><h3>¿Presupuesto máximo?</h3><p>El techo de Jorge Luis decide: ¿Disney 1 o 2 días? ¿Hotel Disney o asociado? ¿Se recorta una ciudad?</p></div>
     <div class="card"><div class="icon">🛂</div><h3>¿Pasaportes listos?</h3><p>Los tres, con vigencia hasta al menos finales de septiembre de 2027.</p></div>
