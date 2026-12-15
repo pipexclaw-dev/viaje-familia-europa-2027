@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>✈️ Europa en familia · Junio 2027</title>
+<meta name="description" content="Plan visual del viaje de Jorge Luis y su familia: Bilbao, Barcelona, Disneyland París y Roma. Requisitos, ruta y presupuesto.">
+<style>
+:root{
+  --ink:#1c2340; --muted:#5a6285; --bg:#f4f6ff; --card:#ffffff;
+  --bilbao:#0e9f8a; --barca:#e0492f; --paris:#7b4fd3; --roma:#e08a00;
+  --accent:#2b50e0; --ok:#0e9f6e; --warn:#e08a00; --radius:20px;
+  --shadow:0 10px 30px rgba(28,35,64,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 70px}
+header.hero{
+  background:linear-gradient(120deg,#16235c 0%,#2b50e0 45%,#7b4fd3 80%,#e0492f 115%);
+  color:#fff;text-align:center;padding:64px 18px 92px;position:relative;overflow:hidden;
+}
+header.hero::after{content:"✈️ 🏰 ⛪ ⚽ 🌉";position:absolute;inset:auto 0 14px 0;font-size:1.5rem;letter-spacing:1.2rem;opacity:.85}
+.hero .kicker{letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;opacity:.85;font-weight:700}
+.hero h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.1;margin:.35em 0 .25em}
+.hero p{font-size:clamp(1rem,2.6vw,1.25rem);opacity:.94;max-width:680px;margin:0 auto}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.95rem;backdrop-filter:blur(4px)}
+.countdown{display:flex;gap:12px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+.cd{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);border-radius:16px;min-width:84px;padding:12px 8px}
+.cd b{display:block;font-size:1.9rem;line-height:1}
+.cd span{font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;opacity:.85}
+nav.toc{position:sticky;top:0;z-index:10;background:rgba(244,246,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #dde3f5}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.toc a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:600;font-size:.92rem;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid #dde3f5}
+nav.toc a:hover{background:var(--accent);color:#fff}
+section{margin-top:44px}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:20px;max-width:760px}
+.grid{display:grid;gap:18px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;border-top:6px solid var(--accent)}
+.card .icon{font-size:2.2rem;line-height:1}
+.card h3{margin:10px 0 4px;font-size:1.2rem}
+.card .dates{font-weight:700;color:var(--muted);font-size:.92rem}
+.card ul{margin:12px 0 0 18px}
+.card li{margin:5px 0}
+.c-bilbao{border-top-color:var(--bilbao)} .c-barca{border-top-color:var(--barca)}
+.c-paris{border-top-color:var(--paris)} .c-roma{border-top-color:var(--roma)}
+.nights{display:inline-block;margin-top:14px;background:#eef1ff;color:var(--accent);font-weight:800;border-radius:999px;padding:4px 14px;font-size:.9rem}
+.route{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 14px;margin-bottom:18px;font-weight:700;text-align:center}
+.route .stop{font-size:1.05rem}
+.route .arrow{color:var(--muted);font-size:1.2rem}
+.route small{display:block;color:var(--muted);font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+th,td{padding:13px 16px;text-align:left;vertical-align:top}
+th{background:#16235c;color:#fff;font-size:.92rem;letter-spacing:.03em}
+tr:nth-child(even) td{background:#f7f9ff}
+td.num,th.num{text-align:right;white-space:nowrap;font-weight:700}
+tr.total td{background:#e7ecff;font-weight:800;font-size:1.05rem}
+.badge{display:inline-block;border-radius:999px;padding:2px 12px;font-size:.82rem;font-weight:800}
+.b-ok{background:#dcf5ea;color:#067a50}.b-warn{background:#fdf0d8;color:#9a6200}.b-info{background:#e2e9ff;color:#2443b8}
+.check{list-style:none}
+.check li{background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:14px 16px;margin-bottom:12px;display:flex;gap:12px;align-items:flex-start}
+.check input{width:22px;height:22px;margin-top:2px;accent-color:var(--ok);flex:none;cursor:pointer}
+.check label{cursor:pointer}
+.check small{display:block;color:var(--muted)}
+.bar-row{display:grid;grid-template-columns:170px 1fr 130px;gap:12px;align-items:center;margin:10px 0;font-size:.95rem}
+.bar-track{background:#e6eaf8;border-radius:999px;height:20px;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#7b4fd3)}
+.bar-row .val{text-align:right;font-weight:700;white-space:nowrap}
+@media(max-width:640px){.bar-row{grid-template-columns:110px 1fr 96px;font-size:.85rem}}
+.big-money{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.money{background:linear-gradient(140deg,#16235c,#2b50e0);color:#fff;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.money.alt{background:linear-gradient(140deg,#7a4a00,#e08a00)}
+.money .amount{font-size:clamp(1.7rem,5vw,2.4rem);font-weight:900;line-height:1.15;margin:6px 0}
+.money p{opacity:.92;font-size:.95rem}
+.calc{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.calc input[type=range]{width:100%;accent-color:var(--accent);height:32px}
+.calc .out{font-size:1.25rem;font-weight:800;color:var(--accent)}
+.timeline{list-style:none;position:relative;margin-left:10px;padding-left:28px;border-left:3px solid #ccd6f6}
+.timeline li{position:relative;padding:0 0 22px}
+.timeline li::before{content:"";position:absolute;left:-39px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #ccd6f6}
+.timeline b.when{color:var(--accent)}
+.note{background:#fff8e8;border:1px solid #f2d492;border-radius:14px;padding:16px 18px;margin-top:16px}
+.note.blue{background:#eef3ff;border-color:#bcccff}
+footer{text-align:center;color:var(--muted);margin-top:60px;font-size:.92rem}
+.print-btn{display:inline-block;margin-top:14px;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:12px 26px;font-size:1rem;font-weight:700;cursor:pointer}
+@media print{nav.toc,.print-btn,.calc{display:none}body{background:#fff}section{margin-top:26px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Cúcuta → Europa · En familia</div>
+  <h1>✈️ Europa en familia<br>junio 2027</h1>
+  <p>Jorge Luis, su esposa y su hija de 5 años vienen a Bilbao… y de ahí, a cumplir sueños: Disneyland París, Roma y el Vaticano, y Barcelona y el Barça.</p>
+  <div class="pills">
+    <span class="pill">📅 5 – 25 junio 2027</span>
+    <span class="pill">🌙 20 noches</span>
+    <span class="pill">👨‍👩‍👧 3 viajeros</span>
+    <span class="pill">🏙️ 4 ciudades</span>
+  </div>
+  <div class="countdown" aria-label="Cuenta atrás">
+    <div class="cd"><b id="cd-d">–</b><span>días</span></div>
+    <div class="cd"><b id="cd-h">–</b><span>horas</span></div>
+    <div class="cd"><b id="cd-m">–</b><span>min</span></div>
+    <div class="cd"><b id="cd-s">–</b><span>seg</span></div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#ruta">🗺️ Ruta</a><a href="#requisitos">🛂 Requisitos</a><a href="#dinero">💶 Dinero</a>
+  <a href="#presupuesto">🧾 Presupuesto</a><a href="#entradas">🎟️ Entradas</a><a href="#calendario">🗓️ Calendario</a><a href="#pendientes">❓ Pendientes</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="ruta">
+  <h2>🗺️ La ruta propuesta</h2>
+  <p class="sub">Orden pensado para no dar vueltas: primero familia y descanso en Bilbao, Disney entre semana (menos colas) y Roma al final, con calma.</p>
+  <div class="route">
+    <span class="stop">🇨🇴 Cúcuta<small>salida</small></span><span class="arrow">✈️→</span>
+    <span class="stop">🌉 Bilbao<small>6 noches</small></span><span class="arrow">✈️→</span>
+    <span class="stop">⚽ Barcelona<small>4 noches</small></span><span class="arrow">✈️→</span>
+    <span class="stop">🏰 París · Disney<small>4 noches</small></span><span class="arrow">✈️→</span>
+    <span class="stop">⛪ Roma<small>5 noches</small></span><span class="arrow">✈️→</span>
+    <span class="stop">🇨🇴 Casa<small>25 junio</small></span>
+  </div>
+  <div class="grid g4">
+    <article class="card c-bilbao">
+      <div class="icon">🌉</div><h3>Bilbao</h3><div class="dates">Sáb 5 – vie 11 junio</div>
+      <ul><li>Llegada y jet lag suave</li><li>Familia y reencuentro</li><li>Guggenheim y Casco Viejo</li><li>Día a San Sebastián (opcional)</li></ul>
+      <span class="nights">6 noches · en casa</span>
+    </article>
+    <article class="card c-barca">
+      <div class="icon">⚽</div><h3>Barcelona</h3><div class="dates">Vie 11 – mar 15 junio</div>
+      <ul><li>Museo del Barça / Camp Nou</li><li>Sagrada Familia</li><li>Park Güell</li><li>Playas y Ramblas</li></ul>
+      <span class="nights">4 noches · hotel</span>
+    </article>
+    <article class="card c-paris">
+      <div class="icon">🏰</div><h3>París · Disneyland</h3><div class="dates">Mar 15 – sáb 19 junio</div>
+      <ul><li><b>2 días en Disneyland</b> (mié–jue, menos colas)</li><li>1 día París ciudad: Torre Eiffel, Sena</li><li>Hotel cerca del parque o asociado</li></ul>
+      <span class="nights">4 noches · hotel</span>
+    </article>
+    <article class="card c-roma">
+      <div class="icon">⛪</div><h3>Roma y Vaticano</h3><div class="dates">Sáb 19 – jue 24 junio</div>
+      <ul><li>Basílica de San Pedro y plaza</li><li>Museos Vaticanos y Capilla Sixtina</li><li>Coliseo y Foro Romano</li><li>Mié 23: posible audiencia papal</li></ul>
+      <span class="nights">5 noches · hotel</span>
+    </article>
+  </div>
+  <div class="note blue">💡 <b>Última noche (24–25 junio):</b> dormir en Bilbao o Madrid para despedirse… o salir directo desde Roma y ahorrar un vuelo interno. A decidir en familia.</div>
+</section>
+
+<section id="requisitos">
+  <h2>🛂 Requisitos para entrar</h2>
+  <p class="sub">Buena noticia: <b>los colombianos no necesitan visa</b> para turismo en el espacio Schengen (hasta 90 días en 180). Pero en la frontera pueden pedir estas pruebas: llevarlas impresas y en el móvil.</p>
+  <ul class="check">
+    <li><input type="checkbox" id="r1"><label for="r1"><b>Pasaportes vigentes</b> — al menos 3 meses después de salir de Europa (hasta finales de septiembre 2027; mejor 6 meses).<small>También el de la niña.</small></label></li>
+    <li><input type="checkbox" id="r2"><label for="r2"><b>Billete de ida y vuelta cerrado</b>, a nombre de cada viajero.<small>Es la prueba de que vuelven a Colombia.</small></label></li>
+    <li><input type="checkbox" id="r3"><label for="r3"><b>Alojamiento demostrado</b> — reservas de hotel en Barcelona, París y Roma.<small>Para los días en casa en Bilbao: carta de invitación oficial (siguiente punto).</small></label></li>
+    <li><input type="checkbox" id="r4"><label for="r4"><b>Carta de invitación oficial</b> — la tramita quien invita en la Policía Nacional de Bilbao, con cita previa.<small>Tasas: 75,05 € de solicitud + 6,54 € de expedición por carta. No es inmediata: pedirla con semanas de margen y enviar el original a Cúcuta.</small></label></li>
+    <li><input type="checkbox" id="r5"><label for="r5"><b>Seguro de viaje</b> mínimo 30.000 €, con repatriación, válido en todo Schengen.<small>El consulado de España lo lista entre los requisitos. Con una niña de 5 años, imprescindible sí o sí.</small></label></li>
+    <li><input type="checkbox" id="r6"><label for="r6"><b>Dinero suficiente demostrable</b> (ver sección 💶).<small>Efectivo, tarjetas y extractos bancarios actualizados.</small></label></li>
+    <li><input type="checkbox" id="r7"><label for="r7"><b>La niña:</b> pasaporte + copia del registro civil de nacimiento.<small>Viajando con papá y mamá no necesita permiso de salida de Colombia.</small></label></li>
+    <li><input type="checkbox" id="r8"><label for="r8"><b>Check-MIG</b> de Migración Colombia antes de salir.<small>Formulario en línea, gratuito.</small></label></li>
+    <li><input type="checkbox" id="r9"><label for="r9"><b>ETIAS:</b> revisar en primavera de 2027.<small>A diciembre de 2026 aún no funciona ni se puede tramitar. No pagar a ninguna web que lo ofrezca ya: es estafa. Al entrar les tomarán foto y huellas (sistema EES), sin sello en el pasaporte.</small></label></li>
+  </ul>
+</section>
+
+<section id="dinero">
+  <h2>💶 El dinero: dos cosas distintas</h2>
+  <p class="sub">No confundir: una cosa es lo que hay que <b>demostrar</b> en la frontera y otra lo que realmente se <b>gasta</b> en el viaje.</p>
+  <div class="big-money">
+    <div class="money alt">
+      <div>🛂 A DEMOSTRAR EN FRONTERA (peor caso)</div>
+      <div class="amount">≈ 7.700 – 8.100 €</div>
+      <p>España pide 122,10 € por persona y día (cifra 2026, mínimo 1.098,90 €). Para 21 días × 3 personas. Se acredita con extractos y tarjetas, <b>no hay que gastarlo ni llevarlo en efectivo</b>. La cifra 2027 puede subir.</p>
+    </div>
+    <div class="money">
+      <div>🎒 GASTO REAL DEL VIAJE (estimado)</div>
+      <div class="amount">7.100 – 11.800 €</div>
+      <p>Familia completa, 20 noches, sin compras grandes. <b>Meta de ahorro sana: unos 9.500 €.</b> El detalle, abajo. 👇</p>
+    </div>
+  </div>
+</section>
+
+<section id="presupuesto">
+  <h2>🧾 Presupuesto estimado · familia de 3</h2>
+  <p class="sub">Estimación de diciembre 2026 para viajar en junio 2027. Los vuelos son la partida que más se mueve: comprar con antelación marca la diferencia.</p>
+  <table>
+    <tr><th>Partida</th><th>Detalle</th><th class="num">Estimado</th></tr>
+    <tr><td>✈️ Vuelos internacionales</td><td>Cúcuta–Bogotá–Europa ida y vuelta (Bogotá–Madrid ronda 807–1.133 USD por adulto según temporada)</td><td class="num">2.400 – 3.400 €</td></tr>
+    <tr><td>🛫 Vuelos internos</td><td>3–4 trayectos entre ciudades, con maletas</td><td class="num">700 – 1.200 €</td></tr>
+    <tr><td>🏨 Hoteles</td><td>13 noches fuera de Bilbao (habitación familiar)</td><td class="num">1.430 – 2.340 €</td></tr>
+    <tr><td>🍽️ Comida</td><td>20 días; en Bilbao, cocina en casa ayuda mucho</td><td class="num">1.200 – 2.600 €</td></tr>
+    <tr><td>🎟️ Entradas</td><td>Disney 2 días + Vaticano + Coliseo + Barça + Sagrada Familia…</td><td class="num">900 – 1.300 €</td></tr>
+    <tr><td>🚇 Transporte local</td><td>Metro, traslados a aeropuertos, tren a Disney</td><td class="num">300 – 500 €</td></tr>
+    <tr><td>🩺 Seguro + carta invitación</td><td>Seguro Schengen familiar y tasas de la carta</td><td class="num">200 – 500 €</td></tr>
+    <tr class="total"><td colspan="2">TOTAL FAMILIA (sin compras grandes)</td><td class="num">7.100 – 11.800 €</td></tr>
+  </table>
+
+  <h3 style="margin:28px 0 8px">📊 ¿En qué se va el dinero? <span style="color:var(--muted);font-weight:600;font-size:.9rem">(punto medio de cada partida)</span></h3>
+  <div id="bars"></div>
+
+  <div class="calc" style="margin-top:26px">
+    <h3>🐷 Calculadora de ahorro</h3>
+    <p style="color:var(--muted)">Meta: <b>9.500 €</b>. Mueve el control según los meses que queden para ahorrar:</p>
+    <input type="range" id="months" min="1" max="18" value="12">
+    <p>Ahorrando durante <b><span id="m-out">12</span> meses</b> → <span class="out"><span id="save-out">792</span> € / mes</span> entre toda la familia.</p>
+  </div>
+</section>
+
+<section id="entradas">
+  <h2>🎟️ Entradas estrella</h2>
+  <p class="sub">Precios de referencia consultados en diciembre 2026. En junio todo se agota: lo importante se reserva en cuanto salga a la venta.</p>
+  <table>
+    <tr><th>Visita</th><th>Precio referencia</th><th>Niña (5 años)</th><th>Cuándo reservar</th></tr>
+    <tr><td>🏰 <b>Disneyland París</b> · 2 días, 2 parques</td><td>148–321 € adulto según fecha (precio dinámico)</td><td>140–303 € (3–11 años)</td><td><span class="badge b-warn">Cuanto antes</span> al fijar días</td></tr>
+    <tr><td>⛪ <b>Museos Vaticanos + Capilla Sixtina</b></td><td>22 € adulto desde 2027 (+5 € reserva online)</td><td><span class="badge b-ok">Gratis</span> menor de 7</td><td><span class="badge b-warn">~60 días antes</span></td></tr>
+    <tr><td>🏛️ <b>Coliseo + Foro + Palatino</b></td><td>18 € adulto</td><td><span class="badge b-ok">Gratis</span> menor de 18</td><td><span class="badge b-warn">30 días antes</span></td></tr>
+    <tr><td>⚽ <b>Museo del Barça</b></td><td>desde 28 € adulto</td><td>≈21 € (4–10 años)</td><td><span class="badge b-info">Con antelación</span></td></tr>
+    <tr><td>🙏 <b>Basílica de San Pedro</b></td><td><span class="badge b-ok">Gratis</span></td><td><span class="badge b-ok">Gratis</span></td><td>Ir temprano; control de seguridad</td></tr>
+  </table>
+  <div class="note">⚽ <b>Ojo con el Camp Nou:</b> en 2026 la entrada básica es museo + mirador de las obras, no el estadio por dentro (el estadio sigue en obras). En junio 2027 habrá que ver cómo va y qué modalidades hay.</div>
+</section>
+
+<section id="calendario">
+  <h2>🗓️ Calendario de preparación</h2>
+  <ul class="timeline">
+    <li><b class="when">Ahora – ene 2027</b><br>Confirmar pasaportes de los tres y presupuesto máximo de Jorge Luis. Decidir ruta y última noche.</li>
+    <li><b class="when">Ene – feb 2027</b><br>Comprar vuelos internacionales (la partida grande). Reservar hoteles con cancelación gratuita.</li>
+    <li><b class="when">Mar – abr 2027</b><br>Comprar entradas Disney con fecha. Contratar seguro Schengen. Revisar si ETIAS ya funciona.</li>
+    <li><b class="when">Abr – may 2027</b><br>Tramitar la carta de invitación en Bilbao y enviar el original a Cúcuta.</li>
+    <li><b class="when">May 2027</b><br>Reservar Museos Vaticanos (~60 días antes) y vuelos internos si faltan.</li>
+    <li><b class="when">Finales may 2027</b><br>Reservar Coliseo (30 días antes). Preparar carpeta de documentos: pasaportes, billetes, reservas, carta, seguro, extractos.</li>
+    <li><b class="when">5 junio 2027 🎉</b><br>¡A volar! Check-MIG hecho y carpeta en el equipaje de mano.</li>
+  </ul>
+</section>
+
+<section id="pendientes">
+  <h2>❓ Preguntas para cerrar el plan</h2>
+  <div class="grid g2">
+    <div class="card"><div class="icon">🏠</div><h3>¿Duermen en casa en Bilbao?</h3><p>Y quién tramita la carta de invitación (debe ser español, ciudadano UE o residente legal en España).</p></div>
+    <div class="card"><div class="icon">🧭</div><h3>¿Viaja alguien con ellos?</h3><p>¿ENGEL se suma a alguna ciudad o la familia viaja sola entre destinos?</p></div>
+    <div class="card"><div class="icon">💰</div><h3>¿Presupuesto máximo?</h3><p>El techo de Jorge Luis decide: ¿Disney 1 o 2 días? ¿Hotel Disney o asociado? ¿Se recorta una ciudad?</p></div>
+    <div class="card"><div class="icon">🛂</div><h3>¿Pasaportes listos?</h3><p>Los tres, con vigencia hasta al menos finales de septiembre de 2027.</p></div>
+  </div>
+  <div style="text-align:center"><button class="print-btn" onclick="window.print()">🖨️ Imprimir / guardar en PDF</button></div>
+</section>
+
+</main>
+
+<footer>
+  <p>✦ Hecho con cariño por Muse, agente personal de ENGEL · Diciembre 2026</p>
+  <p>Estimaciones orientativas: precios y requisitos pueden cambiar antes de junio 2027. Confirmar siempre en fuentes oficiales antes de pagar.</p>
+</footer>
+
+<script>
+// Cuenta atrás al 5 junio 2027, 09:00 (hora de Bilbao)
+const target = new Date("2027-06-05T09:00:00+02:00");
+function tick(){
+  let diff = Math.max(0, target - new Date());
+  const d = Math.floor(diff/864e5), h = Math.floor(diff/36e5)%24,
+        m = Math.floor(diff/6e4)%60, s = Math.floor(diff/1e3)%60;
+  document.getElementById("cd-d").textContent = d;
+  document.getElementById("cd-h").textContent = h;
+  document.getElementById("cd-m").textContent = m;
+  document.getElementById("cd-s").textContent = s;
+}
+tick(); setInterval(tick, 1000);
+
+// Barras de presupuesto (puntos medios)
+const items = [
+  ["✈️ Vuelos internacionales", 2900], ["🏨 Hoteles", 1885], ["🍽️ Comida", 1900],
+  ["🎟️ Entradas", 1100], ["🛫 Vuelos internos", 950], ["🚇 Transporte local", 400],
+  ["🩺 Seguro + carta", 350]
+];
+const max = Math.max(...items.map(i => i[1]));
+document.getElementById("bars").innerHTML = items.map(([name, v]) =>
+  `<div class="bar-row"><span>${name}</span>
+   <div class="bar-track"><div class="bar-fill" style="width:${Math.round(v/max*100)}%"></div></div>
+   <span class="val">≈ ${v.toLocaleString("es-ES")} €</span></div>`).join("");
+
+// Calculadora de ahorro
+const months = document.getElementById("months");
+function calc(){
+  document.getElementById("m-out").textContent = months.value;
+  document.getElementById("save-out").textContent =
+    Math.ceil(9500 / months.value).toLocaleString("es-ES");
+}
+months.addEventListener("input", calc); calc();
+</script>
+</body>
+</html>
